@@ -1,18 +1,26 @@
-# Pre arrival
+## Pre arrival
 * https://www.youtube.com/user/CitImmCanada
+* https://www.cic.gc.ca/english/newcomers/services/index.asp
+* CIIP
+* India2Canada
+* PrepCan
+* Success
+* BuildOn
+
+
 ## Moving to Canada
 * International audience: https://www.canadainternational.gc.ca/
 
 
-# Housing
+## Housing
 
-# Study
+## Study
 * https://www.cicic.ca/ - The Canadian Information Centre for International Credentials
 
-# Work
+## Work
 * https://www.jobbank.gc.ca/home
 
-# Medical
+## Medical
 * Children Immunization
 > Diphtheria
 > Tetanus
@@ -21,7 +29,7 @@
 > Rubella
 > Mumps
 
-# Arrival
+## Arrival
 * SIN
 * PR Card
 * State ID
