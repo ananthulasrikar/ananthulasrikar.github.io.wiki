@@ -7,3 +7,12 @@
 
 # Work
 * https://www.jobbank.gc.ca/home
+
+# Medical
+* Children Immunization
+> Diphtheria
+> Tetanus
+> Poliomyelitis
+> Measles
+> Rubella
+> Mumps
