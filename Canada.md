@@ -21,17 +21,12 @@
 * https://www.jobbank.gc.ca/home
 
 ## Medical
-* Children Immunization
-> Diphtheria
-> Tetanus
-> Poliomyelitis
-> Measles
-> Rubella
-> Mumps
 
-## Arrival
+## Post Arrival
 * SIN
 * PR Card
 * State ID
 * State Health Card
 
+## Finacials
+* https://www.questrade.com/
