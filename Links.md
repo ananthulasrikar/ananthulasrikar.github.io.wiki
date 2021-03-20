@@ -4,3 +4,6 @@
 
 ## URL's to test
 * https://letsencrypt.org/
+
+# Canada-US Exchange
+* https://www.knightsbridgefx.com/
