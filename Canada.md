@@ -28,5 +28,10 @@
 * State ID
 * State Health Card
 
-## Finacials
+## Stockbrokers
 * https://www.questrade.com/
+* https://www.wealthsimple.com/
+
+# Canada-US Exchange
+* https://www.knightsbridgefx.com/
+* https://www.ofx.com/en-ca/
