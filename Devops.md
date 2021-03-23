@@ -1,1 +1,4 @@
 * https://web.devopstopologies.com/
+
+# helm best practices
+* https://codefresh.io/wp-content/uploads/2019/05/Codefresh-Helm-Best-Practices-2019.pdf
