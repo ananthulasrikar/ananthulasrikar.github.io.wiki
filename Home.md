@@ -6,6 +6,6 @@ Welcome to the ananthulasrikar.github.io wiki!
 * Website : http://srikar.io
 * 
 
-Electricity related learning
+# power savers
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/lighting-comparison-fact-sheet.pdf
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/led-availability-chart.pdf
