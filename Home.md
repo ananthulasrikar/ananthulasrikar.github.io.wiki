@@ -9,3 +9,6 @@ Welcome to the ananthulasrikar.github.io wiki!
 # power savers
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/lighting-comparison-fact-sheet.pdf
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/led-availability-chart.pdf
+
+# internships 
+* Microsoft leap - https://www.microsoft.com/en-us/leap/ - 8 weeks
