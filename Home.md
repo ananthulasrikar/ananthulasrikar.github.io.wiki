@@ -11,4 +11,4 @@ Welcome to the ananthulasrikar.github.io wiki!
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/led-availability-chart.pdf
 
 # internships 
-* Microsoft leap - https://www.microsoft.com/en-us/leap/ - 8 weeks
+* Microsoft leap - https://www.microsoft.com/en-us/leap/ - 16 weeks
