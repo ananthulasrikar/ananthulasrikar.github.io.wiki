@@ -6,6 +6,11 @@ Welcome to the ananthulasrikar.github.io wiki!
 * Website : http://srikar.io
 * 
 
+# numistamatic
+* http://en.numista.com
+* http://www.usmint.gov/
+* http://igmmumbai.spmcil.com
+
 # power savers
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/lighting-comparison-fact-sheet.pdf
 * https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/power-smart/residential/programs/led-availability-chart.pdf
