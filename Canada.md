@@ -39,3 +39,4 @@
 
 # Currency exchange
 * https://www.knightsbridgefx.com/
+* https://wise.com/us/multi-currency-account/
