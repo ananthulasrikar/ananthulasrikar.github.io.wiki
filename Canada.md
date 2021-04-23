@@ -36,3 +36,6 @@
 
 ## Post arrival to BC
 * https://newtobc.ca/
+
+# Currency exchange
+* https://www.knightsbridgefx.com/
