@@ -1,0 +1,1 @@
+* Microsoft - https://www.microsoft.com/en-us/teals/volunteer-guide
