@@ -41,5 +41,6 @@
 * https://www.knightsbridgefx.com/
 * https://wise.com/us/multi-currency-account/
 
-## Banking
+## Cross boarder Banking
 * RBC Account in US - https://www.rbcbank.com/assets/Uploads/pdfs/Business-Schedule-of-Fees.pdf
+* BMO Harris discussion - https://forums.redflagdeals.com/cross-border-business-banking-1769183/2/
