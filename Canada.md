@@ -33,6 +33,7 @@
 ## Canada-US Exchange
 * https://www.knightsbridgefx.com/
 * https://www.ofx.com/en-ca/
+* CAD to USD - https://wealthsavvy.ca/norberts-gambit-questrade/
 
 ## Post arrival to BC
 * https://newtobc.ca/
