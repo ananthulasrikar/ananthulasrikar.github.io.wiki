@@ -40,3 +40,6 @@
 # Currency exchange
 * https://www.knightsbridgefx.com/
 * https://wise.com/us/multi-currency-account/
+
+## Banking
+* RBC Account in US - https://www.rbcbank.com/assets/Uploads/pdfs/Business-Schedule-of-Fees.pdf
