@@ -32,3 +32,4 @@ Welcome to the ananthulasrikar.github.io wiki!
 # taxes-india
 * https://learn.quicko.com
 * https://www.bemoneyaware.com/blog/
+* https://zerodha.com/varsity/
