@@ -30,5 +30,5 @@ Welcome to the ananthulasrikar.github.io wiki!
 * Microsoft leap - https://www.microsoft.com/en-us/leap/ - 16 weeks
 
 # taxes
-# india
+## india
 * quicko.com - https://learn.quicko.com
