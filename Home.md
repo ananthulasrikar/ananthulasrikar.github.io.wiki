@@ -28,3 +28,7 @@ Welcome to the ananthulasrikar.github.io wiki!
 
 # internships 
 * Microsoft leap - https://www.microsoft.com/en-us/leap/ - 16 weeks
+
+# taxes
+# india
+* quicko.com - https://learn.quicko.com
