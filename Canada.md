@@ -30,17 +30,16 @@
 * https://www.questrade.com/
 * https://www.wealthsimple.com/
 
-## Canada-US Exchange
-* https://www.knightsbridgefx.com/
-* https://www.ofx.com/en-ca/
-* CAD to USD - https://wealthsavvy.ca/norberts-gambit-questrade/
-
 ## Post arrival to BC
 * https://newtobc.ca/
 
-# Currency exchange
+# Canada-US Currency Exchange
 * https://www.knightsbridgefx.com/
 * https://wise.com/us/multi-currency-account/
+* https://www.compareremit.com/
+* https://www.ofx.com/en-ca/
+* https://www.instarem.com/en-ca/
+* CAD to USD - https://wealthsavvy.ca/norberts-gambit-questrade/
 
 ## Cross boarder Banking
 * RBC Account in US - https://www.rbcbank.com/assets/Uploads/pdfs/Business-Schedule-of-Fees.pdf
