@@ -1,3 +1,4 @@
+
 ## Pre arrival
 * https://www.youtube.com/user/CitImmCanada
 * https://www.cic.gc.ca/english/newcomers/services/index.asp
@@ -6,6 +7,9 @@
 * PrepCan
 * Success
 * BuildOn
+
+## Application for PR
+* Bits pilani Transcripts - https://www.bits-pilani.ac.in/QualificationVerification
 
 ## Moving to Canada
 * International audience: https://www.canadainternational.gc.ca/
