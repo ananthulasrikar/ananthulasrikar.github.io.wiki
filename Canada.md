@@ -7,12 +7,14 @@
 * PrepCan
 * Success
 * BuildOn
+* Access employment - http://accesemployment.ca/
 
 ## Application for PR
 * Bits pilani Transcripts - https://www.bits-pilani.ac.in/QualificationVerification
 
 ## Moving to Canada
 * International audience: https://www.canadainternational.gc.ca/
+* Canada information Center for international Credentails - https://www.cicic.ca/1129/provinces_and_territories_of_canada.canada
 
 ## Housing
 
@@ -21,6 +23,8 @@
 
 ## Work
 * https://www.jobbank.gc.ca/home
+* https://digital.gov.bc.ca/marketplace/opportunities
+
 
 ## Medical
 
@@ -51,3 +55,19 @@
 
 ## Financial planning
 * https://en.wikipedia.org/wiki/FIRE_movement
+* tax - madanca - https://madanca.com/
+* Consultant vs FTE - https://www.toptal.com/freelance/don-t-be-fooled-the-real-cost-of-employees-and-consultants
+
+# payroll
+* https://www.payworks.ca/payroll-legislation/
+
+# EOR
+* https://velocityglobal.com/blog/eor-employer-of-record-explained-for-international-companies/
+* https://www.thepayrolledge.com/faq
+
+# Find companies
+* https://beta.canadasbusinessregistries.ca/
+
+# registration
+* company - https://www.ownr.co/
+* https://www.bizpal.ca/

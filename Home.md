@@ -40,4 +40,11 @@ Welcome to the ananthulasrikar.github.io wiki!
 
 # Offers
 * Travel
-- https://sp.booking.com/index.html?aid=1828403 - Booking.com via HDFC
+* https://sp.booking.com/index.html?aid=1828403 - Booking.com via HDFC
+
+# Find company details
+* California USA - https://www.sos.ca.gov/business-programs/business-entities/information-requests/#certs
+
+# europe
+* moving to europe - https://ec.europa.eu/immigration/node_en
+* jobs - https://ec.europa.eu/eures/public/en/jobseekers-dashboard

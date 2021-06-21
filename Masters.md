@@ -3,3 +3,9 @@
 
 UT-Austin
 * https://www.cs.utexas.edu/sites/default/files/documents/MCSO_Fall_2021_Admissions_Checklist.pdf
+
+scholarships
+* http://www.oas.org/en/
+
+interships
+* https://www.swap.ca/
