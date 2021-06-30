@@ -5,3 +5,4 @@
 
 # aws architechtures
 * https://www.stacksimplify.com/
+* https://github.com/aws/aws-eks-best-practices/
