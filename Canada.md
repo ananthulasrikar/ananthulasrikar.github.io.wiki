@@ -17,6 +17,11 @@
 * Canada information Center for international Credentails - https://www.cicic.ca/1129/provinces_and_territories_of_canada.canada
 
 ## Housing
+* https://www.vancouverrentit.com
+* https://rentitfurnished.com
+* https://www.zumper.com
+* 
+
 
 ## Study
 * https://www.cicic.ca/ - The Canadian Information Centre for International Credentials
