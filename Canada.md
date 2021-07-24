@@ -20,7 +20,8 @@
 * https://www.vancouverrentit.com
 * https://rentitfurnished.com
 * https://www.zumper.com
-* 
+* https://liv.rent
+
 
 
 ## Study
