@@ -11,6 +11,7 @@
 
 ## Application for PR
 * Bits pilani Transcripts - https://www.bits-pilani.ac.in/QualificationVerification
+* Work vs internship - https://pwp.vpl.ca/siic/job-search-resources/internships-and-mentorships/
 
 ## Moving to Canada
 * International audience: https://www.canadainternational.gc.ca/
