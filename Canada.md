@@ -17,6 +17,9 @@
 * International audience: https://www.canadainternational.gc.ca/
 * Canada information Center for international Credentails - https://www.cicic.ca/1129/provinces_and_territories_of_canada.canada
 
+### New commers Alberta
+* https://www.criec.ca
+
 ## Housing
 * https://www.vancouverrentit.com
 * https://rentitfurnished.com
