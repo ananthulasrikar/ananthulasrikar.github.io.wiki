@@ -12,21 +12,7 @@ Welcome to the ananthulasrikar.github.io wiki!
 # complex topics in simple terms
 * https://www.simplanations.in/
 
-# tech
-* Linux distribution timeline - https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg
-* Software licenses in plain english - https://tldrlegal.com/
-* Security - https://application.security/
-* Maven in 5min - https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
-* Git in 15min - https://try.github.io/
-* crontab - https://crontab.guru/
-
-# youtube
-* Tech in 100 seconds - https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA
-
-# online learning (tech)
-* educative.io - https://www.educative.io/courses/grokking-the-system-design-interview
-
-# internships 
+# internships
 * Microsoft leap - https://www.microsoft.com/en-us/leap/ - 16 weeks
 
 # taxes-india
@@ -48,3 +34,6 @@ Welcome to the ananthulasrikar.github.io wiki!
 # europe
 * moving to europe - https://ec.europa.eu/immigration/node_en
 * jobs - https://ec.europa.eu/eures/public/en/jobseekers-dashboard
+
+# documentary
+* https://www.documentarytube.com/

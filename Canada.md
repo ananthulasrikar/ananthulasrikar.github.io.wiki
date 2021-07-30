@@ -16,17 +16,35 @@
 ## Moving to Canada
 * International audience: https://www.canadainternational.gc.ca/
 * Canada information Center for international Credentails - https://www.cicic.ca/1129/provinces_and_territories_of_canada.canada
+* https://volunteer.ca/
 
-### New commers Alberta
+### Alberta
 * https://www.criec.ca
 
-## Housing
+### British Columbia
+* https://newtobc.ca/
+
+### ontario
+* https://settlement.org
+* https://www.moresettlement.org/
+
+## Housing for short term
+* booking airbnb made easy with https://www.airdna.co/top
+* https://www.vrbo.com/
+* http://airbnb.com
+
+## Housing for rent long term
 * https://www.vancouverrentit.com
 * https://rentitfurnished.com
 * https://www.zumper.com
 * https://liv.rent
+* http://walkscore.com
 
-
+## Buy/sell properties (house) analysis
+* https://www.zoocasa.com/
+* http://realtor.ca
+* https://www.remax.ca
+* https://www.airdna.co
 
 ## Study
 * https://www.cicic.ca/ - The Canadian Information Centre for International Credentials
@@ -44,12 +62,13 @@
 * State ID
 * State Health Card
 
-## Stockbrokers
-* https://www.questrade.com/
-* https://www.wealthsimple.com/
+# driving
+* https://icandrive.ca
 
-## Post arrival to BC
-* https://newtobc.ca/
+## Stockbrokers
+* https://www.wealthsimple.com/
+* https://www.questrade.com/
+
 
 # Canada-US Currency Exchange
 * https://www.knightsbridgefx.com/
@@ -78,6 +97,24 @@
 # Find companies
 * https://beta.canadasbusinessregistries.ca/
 
-# registration
-* company - https://www.ownr.co/
+# company registration
+* Business structures in BC - https://entity-selection-prod.apps.silver.devops.gov.bc.ca
+* https://www.ownr.co/
 * https://www.bizpal.ca/
+*
+
+# support/offers for small businesses
+* Canadian Federation of Independent Business https://www.cfib-fcei.ca/
+* small & medium enterprise toolkit - https://www.cbsa-asfc.gc.ca/sme-pme/
+* https://smallbusinessbc.ca
+* https://www.futurpreneur.ca
+* https://www.startupcan.ca/
+
+# buying gadgets
+* bestbuy classification - https://www.bestbuy.ca/en-ca/collection/best-buy-outlet/113080
+
+# destination canada
+## ontario
+* https://museumspassport.ca/
+## british columbia
+*
