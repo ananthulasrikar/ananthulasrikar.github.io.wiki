@@ -14,6 +14,7 @@
 * Software licenses in plain english - https://tldrlegal.com/
 * Security - https://application.security/
 * crontab - https://crontab.guru/
+* semantic version notation - https://semver.npmjs.com/
 
 ## architechtures
 * https://www.stacksimplify.com/
