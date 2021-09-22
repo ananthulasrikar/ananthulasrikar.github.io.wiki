@@ -15,7 +15,8 @@
 * Security - https://application.security/
 * crontab - https://crontab.guru/
 * semantic version notation - https://semver.npmjs.com/
-* Find how any IP is connected - chttps://www.threatcrowd.org/
+* Find how any IP is connected - https://www.threatcrowd.org/
+* free webhooks - https://smee.io/ , https://ngrok.com/
 
 ## architechtures
 * https://www.stacksimplify.com/
