@@ -16,6 +16,7 @@
 * crontab - https://crontab.guru/
 * semantic version notation - https://semver.npmjs.com/
 * Find how any IP is connected - https://www.threatcrowd.org/
+* fun way of learning concepts - https://wizardzines.com/
 * free webhooks - https://smee.io/ , https://ngrok.com/
 
 ## architechtures
