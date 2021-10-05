@@ -18,6 +18,7 @@
 * Find how any IP is connected - https://www.threatcrowd.org/
 * fun way of learning concepts - https://wizardzines.com/
 * free webhooks - https://smee.io/ , https://ngrok.com/
+* git commits emoji - https://gitmoji.dev/
 
 ## architechtures
 * https://www.stacksimplify.com/
