@@ -1,5 +1,11 @@
-# jobs Prep
+# job-prep-IT
 * https://yourbasic.org/algorithms/algorithms/
+
+# PR-programs-IT
+- AWS re-start: https://aws.amazon.com/training/restart/
+- https://npowercanada.ca/
+- https://www.mosaicbc.org/wp-content/uploads/2021/04/F2TC-Flyer-Participants-2021-04-18.pdf
+- https://accesemployment.ca/programs/bridging-and-sector-specific-programs/cybersecurity-connections
 
 
 # salary guides
@@ -13,13 +19,21 @@
 * Employee vs Self employed - https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html#P339_628675
 
 
-# Job websites
+# websites-for-jobs
 - https://www.prospect.fyi
 - https://jobs.cncf.io/
-- guru.com
-- hired.com
+- https://www.guru.com/
+- https://hired.ca/
 - http://intelletec.com/
+- https://www.glassdoor.ca/
+- https://ca.indeed.com/
+- https://www.fossjobs.net/
+- https://www.simplyhired.com/
+
+# websites-for-jobs-women
 
 # only remote
 - https://turing.com/
--
+- https://remoters.net/
+- https://weworkremotely.com/
+

@@ -1,5 +1,6 @@
 
 ## Pre arrival
+* https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/newcomers.html
 * https://www.youtube.com/user/CitImmCanada
 * https://www.cic.gc.ca/english/newcomers/services/index.asp
 * CIIP
@@ -31,7 +32,7 @@
 ## Housing for short term
 * booking airbnb made easy with https://www.airdna.co/top
 * https://www.vrbo.com/
-* http://airbnb.com
+
 
 ## Housing for rent long term
 * https://www.vancouverrentit.com
@@ -98,11 +99,14 @@
 
 # Find companies
 * https://beta.canadasbusinessregistries.ca/
+* https://www.canadastop100.com/bc/
+* https://www.greatplacetowork.ca/
+* https://www.vpl.ca/siic/guide/job-search-resources/finding-companies-that-hire-new-immigrants/finding-company-that-hires-newcomers
 
 # company registration
 * Business structures in BC - https://entity-selection-prod.apps.silver.devops.gov.bc.ca
 * https://www.ownr.co/
-* https://www.bizpal.ca/
+* https://www.bizpal.ca/ - License 
 *
 
 # support/offers for small businesses
@@ -118,5 +122,6 @@
 # destination canada
 ## ontario
 * https://museumspassport.ca/
+
 ## british columbia
 *
