@@ -9,6 +9,9 @@
 * Success
 * BuildOn
 * Access employment - http://accesemployment.ca/
+* COSTI
+* ICTC
+* settlement.org (Ontario)
 
 ## Application for PR
 * Bits pilani Transcripts - https://www.bits-pilani.ac.in/QualificationVerification
@@ -123,5 +126,13 @@
 ## ontario
 * https://museumspassport.ca/
 
-## british columbia
-*
+
+# insurance
+- https://www.costco.ca/costco-services.html
+Call to customer care & ask the following.
+
+Is the insurance same as offered to other customers?
+If partnership is cancelled, do we have to transfer to normal plans offered to other customers ?
+Is it portable to other insurance providers in case (of non-completing waiting periods , not saitisfied with service etc)?
+To be paid monthly / annually (if we pay annually is there any discounts)?
+What is the eligibility to get this policy?

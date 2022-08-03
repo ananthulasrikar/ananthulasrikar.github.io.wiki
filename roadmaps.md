@@ -1,6 +1,7 @@
 # general
 ## tech best websites
 * https://www.educative.io/
+
 ## financial
 * https://www.skillshare.com
 

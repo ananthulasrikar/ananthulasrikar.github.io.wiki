@@ -1,3 +1,6 @@
+# India
+- * https://tophire.co
+
 # job-prep-IT
 * https://yourbasic.org/algorithms/algorithms/
 
@@ -6,7 +9,17 @@
 - https://npowercanada.ca/
 - https://www.mosaicbc.org/wp-content/uploads/2021/04/F2TC-Flyer-Participants-2021-04-18.pdf
 - https://accesemployment.ca/programs/bridging-and-sector-specific-programs/cybersecurity-connections
+- https://wearebctech.com/priorities/growing-the-tech-talent-pool/digital-lift-rapid-skilling/
 
+# PR programs
+# Ontario
+- https://www.culturelink.ca/
+# BC
+- YesChef
+- YMCA
+- Library champions
+- Bike Mentorship
+- 
 
 # salary guides
 * Randstad - https://content.randstad.ca/hubfs/2019-010%20-%20Salary%20Guide%202020/Salary_Guide_extended%20version_digital_EN.pdf
@@ -29,11 +42,20 @@
 - https://ca.indeed.com/
 - https://www.fossjobs.net/
 - https://www.simplyhired.com/
+- https://www.intelletec.com/
+- JobBait 
+- career cloud
+- dice
+- career builder
+- 
 
 # websites-for-jobs-women
+- Affirmative programs in BC
+
 
 # only remote
 - https://turing.com/
 - https://remoters.net/
 - https://weworkremotely.com/
+
 

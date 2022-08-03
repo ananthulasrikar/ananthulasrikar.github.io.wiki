@@ -2,6 +2,8 @@
 * For colleges list - https://www.collegesinstitutes.ca/
 * For universities list - https://www.universitystudy.ca/
 
+# SOP
+- https://threadreaderapp.com/thread/933388419589459969.html
 # offers
 * SPC Card - https://newyouth.ca/en/resources/daily-life/personal-finance/how-do-i-save-money-student-price-card-spc
 * For free software - https://onthehub.com/
@@ -19,7 +21,7 @@
 * http://www.oas.org/en/
 * https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng
 
-# interships
+# internships
 * https://www.swap.ca/
 * https://internships.github.com/
 * https://summerofcode.withgoogle.com

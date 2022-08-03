@@ -1,2 +1,0 @@
-# jobs
-* https://tophire.co
