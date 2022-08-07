@@ -14,11 +14,14 @@
 # PR programs
 # Ontario
 - https://www.culturelink.ca/
+- http://p2pcanada.ca/promising-practices/category/sharing-settlement-and-integration-practices-that-work/
 # BC
 - YesChef
 - YMCA
 - Library champions
 - Bike Mentorship
+
+
 - 
 
 # salary guides
@@ -43,11 +46,24 @@
 - https://www.fossjobs.net/
 - https://www.simplyhired.com/
 - https://www.intelletec.com/
-- JobBait 
-- career cloud
-- dice
-- career builder
-- 
+- https://www.dice.com/
+- https://www.crossover.com/
+- https://www.toptal.com/careers
+- https://angel.co/jobs
+- https://www.jobbank.gc.ca/home
+- https://vanhack.com/jobs
+- https://www.facet.net/
+- https://motionrecruitment.com/
+- https://www.linkedin.com/jobs
+- https://www.randstad.ca/
+- https://www.monster.ca/
+- https://www.bcjobs.ca/
+- https://www.womenwhocode.com/jobs
+- https://www.womentech.net/en-ca/jobs
+- https://www.hiretechladies.com/jobs
+- https://girlswhocode.com/
+
+
 
 # websites-for-jobs-women
 - Affirmative programs in BC
