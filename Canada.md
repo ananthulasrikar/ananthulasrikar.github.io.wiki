@@ -43,6 +43,11 @@
 * https://www.zumper.com
 * https://liv.rent
 * http://walkscore.com
+* https://www.kijiji.ca
+* https://www.rentboard.ca/
+* https://www.rentseeker.ca/
+* https://apartmentlove.com/
+* https://www.realtor.ca/
 
 ## Buy/sell properties (house) analysis
 * https://www.zoocasa.com/
