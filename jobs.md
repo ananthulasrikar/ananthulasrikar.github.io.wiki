@@ -17,11 +17,25 @@
 # Ontario
 - https://www.culturelink.ca/
 - http://p2pcanada.ca/promising-practices/category/sharing-settlement-and-integration-practices-that-work/
+
 # BC
-- YesChef
-- YMCA
-- Library champions
-- Bike Mentorship
+- YesChef Cooking program - https://www.froghollow.bc.ca/programs-services/settlement/settlement-youth-yes-chef/
+- YMCA (Fitness, Tennis, Canada Citizenship) - https://www.gv.ymca.ca/newcomer-services
+- Library champions - https://newtobc.ca/library-champions-project/
+- Bike Mentorship - https://issbc.org/our-events/information-session-newcomer-bike-mentorship-program/
+- Learn Free French - https://educacentre.com/en/settlement-services/clic/
+- Legislative assembly BC special tours - https://www.leg.bc.ca/content-peo/Pages/Special-Programs.aspx
+- Parliamentary Education Office and the Legislative Library Tours - https://www.leg.bc.ca/content-peo/Pages/Educational-Programs%20and%20Workshops.aspx
+- Canoo app (Visit Canada places for free) - https://canoo.ca/
+- Defense Training - https://www.foundation4ward.org/self-defense-training/
+- 
+
+# Internships
+- https://wearebctech.com/talent/bc-tech-intern-program/
+- 
+
+- Events & workshops
+- https://impactnorthshore.ca/workshops/
 
 
 - 
@@ -64,11 +78,16 @@
 - https://www.womentech.net/en-ca/jobs
 - https://www.hiretechladies.com/jobs
 - https://girlswhocode.com/
+- https://app.gun.io/
+- https://clouddevs.com/toptal-alternatives/#StackOverflowTalent-vs-toptal
+- https://clouddevs.com/
+- https://www.freshgigs.ca/jobs
 
 
 
 # websites-for-jobs-women
 - Affirmative programs in BC
+
 
 
 # only remote

@@ -74,6 +74,9 @@
 ## Health
 ### British Columbia
 * Difference between Urgent & Primary Care Center (UPCC) vs Emergency Dept - http://www.vch.ca/Locations-Services/result?res_id=1438
+#### Dental
+#### Naturopath
+- https://boucherclinic.org/
 
 ## Post Arrival
 * SIN
@@ -97,7 +100,7 @@
 * https://www.instarem.com/en-ca/
 * CAD to USD - https://wealthsavvy.ca/norberts-gambit-questrade/
 
-## Cross boarder Banking
+## Cross border Banking
 * RBC Account in US - https://www.rbcbank.com/assets/Uploads/pdfs/Business-Schedule-of-Fees.pdf
 * BMO Harris discussion - https://forums.redflagdeals.com/cross-border-business-banking-1769183/2/
 
@@ -119,11 +122,16 @@
 * https://www.greatplacetowork.ca/
 * https://www.vpl.ca/siic/guide/job-search-resources/finding-companies-that-hire-new-immigrants/finding-company-that-hires-newcomers
 
+# understand companies numbers
+* https://ised-isde.canada.ca/app/ixb/fpd-dpf/report
+
 # company registration
 * Business structures in BC - https://entity-selection-prod.apps.silver.devops.gov.bc.ca
 * https://www.ownr.co/
-* https://www.bizpal.ca/ - License 
-*
+* https://www.bizpal.ca/ - License
+* https://www.goodlawyer.ca/ - uber for lawyer
+
+
 
 # support/offers for small businesses
 * Canadian Federation of Independent Business https://www.cfib-fcei.ca/
@@ -131,6 +139,7 @@
 * https://smallbusinessbc.ca
 * https://www.futurpreneur.ca
 * https://www.startupcan.ca/
+* https://wiki.clicklaw.bc.ca/index.php - one-stop portal to legal information & assistance for the public in BC.
 
 # buying gadgets
 * bestbuy classification - https://www.bestbuy.ca/en-ca/collection/best-buy-outlet/113080
