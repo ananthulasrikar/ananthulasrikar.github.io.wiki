@@ -5,5 +5,4 @@
 * US - https://www.backmarket.com/
 * US - https://www.gazelle.com/
 
-# ikea-tobuy-cheapest-list
 - 

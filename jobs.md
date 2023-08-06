@@ -28,7 +28,7 @@
 - Parliamentary Education Office and the Legislative Library Tours - https://www.leg.bc.ca/content-peo/Pages/Educational-Programs%20and%20Workshops.aspx
 - Canoo app (Visit Canada places for free) - https://canoo.ca/
 - Defense Training - https://www.foundation4ward.org/self-defense-training/
-- 
+- Learning French - https://educacentre.com/
 
 # Internships
 - https://wearebctech.com/talent/bc-tech-intern-program/
