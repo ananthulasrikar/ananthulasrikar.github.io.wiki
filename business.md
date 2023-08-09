@@ -22,3 +22,8 @@
 - https://mileiq.com/blog-en-ca/tax-tips-canadians-work-us-companies-canada
 - https://ca.talent.com/advice/article/some-tax-implications-to-keep-in-mind-for-people-working-remotely-in-canada
 - https://www.taxtips.ca/glossary/small-business-deduction.htm
+
+
+# write about reading stats abt business , financial reports
+# enrolling to startup programs by SBBC, VPL etc
+# 
