@@ -136,7 +136,8 @@ http://ieltsliz.com/ielts-reading-lessons-information-and-tips/ --- Reading prac
 * https://digital.gov.bc.ca/marketplace/opportunities
 
 
-## Explore PR Programs funded by IRCC, Networking, Attending local events
+## Explore PR Programs funded by IRCC, Networking, Attending local events all are for free
+### British Columbia
 * Find settlement agencies: https://www.cic.gc.ca/english/newcomers/services/index.asp
     * ISSOfBC
     * MOSAIC
@@ -145,22 +146,8 @@ http://ieltsliz.com/ielts-reading-lessons-information-and-tips/ --- Reading prac
     * Impact North Shore
     * Library
     * Impact NorthShore workshops - https://impactnorthshore.ca/workshops/
-* Volunteering:
-    * https://volunteer.ca/
 
-# PR-funded-IT-programs (reach out to them for funding options)
-- AWS re-start: https://aws.amazon.com/training/restart/
-- https://npowercanada.ca/
-- https://www.mosaicbc.org/wp-content/uploads/2021/04/F2TC-Flyer-Participants-2021-04-18.pdf
-- https://accesemployment.ca/programs/bridging-and-sector-specific-programs/cybersecurity-connections
-- https://wearebctech.com/priorities/growing-the-tech-talent-pool/digital-lift-rapid-skilling/
-- https://www.lighthouselabs.ca/
-- https://brainstation.io/
-
-### Alberta
-* https://www.criec.ca
-
-### British Columbia - All programs are for free
+#### Programs that we attended
 - YesChef Cooking program - https://www.froghollow.bc.ca/programs-services/settlement/settlement-youth-yes-chef/
 - YMCA (Fitness, Tennis, Canada Citizenship) - https://www.gv.ymca.ca/newcomer-services
 - Library champions - https://newtobc.ca/library-champions-project/
@@ -172,19 +159,29 @@ http://ieltsliz.com/ielts-reading-lessons-information-and-tips/ --- Reading prac
 - Defense Training - https://www.foundation4ward.org/self-defense-training/
 - Learning French - https://educacentre.com/
 
+* Volunteering:
+    * https://volunteer.ca/
+* Women
+    * https://ywcavan.org/powerup
+
+* IT-Programs (Reachout to them for funding)
+- AWS re-start: https://aws.amazon.com/training/restart/
+- https://npowercanada.ca/
+- https://www.mosaicbc.org/wp-content/uploads/2021/04/F2TC-Flyer-Participants-2021-04-18.pdf
+- https://accesemployment.ca/programs/bridging-and-sector-specific-programs/cybersecurity-connections
+- https://wearebctech.com/priorities/growing-the-tech-talent-pool/digital-lift-rapid-skilling/
+- https://www.lighthouselabs.ca/
+- https://brainstation.io/
+
+### Alberta
+* https://www.criec.ca
+
 ### ontario
 * https://settlement.org
 * https://www.moresettlement.org/
 * https://museumspassport.ca/
 * https://www.culturelink.ca/
 * http://p2pcanada.ca/promising-practices/category/sharing-settlement-and-integration-practices-that-work/
-
-
-
-
-
-### Across Canada
-* Destination Canada website
 
 ## Health
 ### British Columbia
@@ -198,6 +195,10 @@ http://ieltsliz.com/ielts-reading-lessons-information-and-tips/ --- Reading prac
 ## Tax planning
 ### CA's
 * https://madanca.com/
+
+### Understand Canada payroll
+- https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/businesses-video-gallery/payroll-101.html
+- https://publications.gc.ca/site/eng/9.801567/publication.html 
 
 ## Investments / Financial Planning
 ### Buy/sell properties (house) analysis
@@ -254,6 +255,8 @@ http://ieltsliz.com/ielts-reading-lessons-information-and-tips/ --- Reading prac
 ### Funding?
 * Some links from CRA
 
+## Tax planning for CCPC
+- https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html
 
 # buying extended health insurance on your own
 - https://www.costco.ca/costco-services.html
@@ -265,4 +268,9 @@ Is it portable to other insurance providers in case (of non-completing waiting p
 To be paid monthly / annually (if we pay annually is there any discounts)?
 What is the eligibility to get this policy?
 
-
+# Explore Canada
+## Across Canada
+* Destination Canada website
+* https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/publication-welcome-canada-what-you-should-know.html
+## BC
+* https://www.welcomebc.ca/Start-Your-Life-in-B-C/Newcomers-Guides
